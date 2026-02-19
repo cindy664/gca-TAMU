@@ -1,4 +1,129 @@
-{
-"secondaryBrandColor":"#ffb300",
-"primaryBrandColor":"#000000",
-} 
+[
+  {
+    "item": "home",
+    "schoolname": "Texas A&M University",
+    "abbreviation": "TAMU",
+    "genericProgramName": "The Global Career Accelerator",
+    "secondaryBrandColor": "#500000",
+    "primaryBrandColor": "#3C0001",
+    "buttonColor": "#500000",
+    "buttonTextColor": "#ffffff",
+    "logo": "https://d15k2d11r6t6rl.cloudfront.net/public/users/Integrators/669d5713-9b6a-46bb-bd7e-c542cff6dd6a/bad0d961febe4f229536d370ebbb97ed/logo-school-dynamic-email/tamu.png",
+    "cobranded_logo": "https://d15k2d11r6t6rl.cloudfront.net/public/users/Integrators/669d5713-9b6a-46bb-bd7e-c542cff6dd6a/bad0d961febe4f229536d370ebbb97ed/logo-school-cobrand-gca-dynamic-email/tamu.png",
+    "partner_id": "0014T00000ZyjhVQAR",
+    "programName": "Texas A&M Global Career Accelerator",
+    "termsandConditionsPolicy": "https://www.tamu.edu/statements/privacy.html",
+    "registrationMessage": "Registration is now open.",
+    "credits": "3 Texas A&M credits",
+    "startDate": "May 26",
+    "endDate": "August 6"
+  },
+  {
+    "item": "about",
+    "schoolname": "Texas A&M University",
+    "genericProgramName": "The Global Career Accelerator",
+    "schoolFullAddress": "Pavilion, 424 Spence Street, First Floor College Station, TX 77843",
+    "abbreviation": "TAMU",
+    "phone": "(979) 800-3808",
+    "credits": "3 Texas A&M credits",
+    "programFee": "+ 1,800",
+    "seasonYear": "Summer 2026",
+    "term": "Summer",
+    "season": "Summer",
+    "registrationMessage": "Registration is now open."
+  },
+  {
+    "item": "explore-tracks",
+    "credits": "3 Texas A&M credits",
+    "abbreviation": "TAMU",
+    "registrationMessage": "Registration is now open."
+  },
+  {
+    "item": "digital-marketing",
+    "schoolname": "Texas A&M University",
+    "trackTitle": "Digital Marketing Track",
+    "credits": "3 Texas A&M credits",
+    "abbreviation": "TAMU",
+    "registrationMessage": "Registration is now open.",
+    "courseCode1": "UGST 484-502",
+    "seasonYear1": "Summer 2026",
+    "seasonYear2": "Fall 2026",
+    "term1StartDate": "May 26",
+    "term1EndDate": "August 6",
+    "term2StartDate": "August 24",
+    "term2EndDate": "December 10"
+  },
+  {
+    "item": "coding-for-web",
+    "schoolname": "Texas A&M University",
+    "trackTitle": "Web Development for Everyone Track",
+    "credits": "3 Texas A&M credits",
+    "abbreviation": "TAMU",
+    "registrationMessage": "Registration is now open.",
+    "courseCode1": "UGST 484-502",
+    "seasonYear1": "Summer 2026",
+    "seasonYear2": "Fall 2026",
+    "term1StartDate": "May 26",
+    "term1EndDate": "August 6",
+    "term2StartDate": "August 24",
+    "term2EndDate": "December 10"
+  },
+  {
+    "item": "data-analytics",
+    "schoolname": "Texas A&M University",
+    "trackTitle": "Data Analytics Track",
+    "credits": "3 Texas A&M credits",
+    "abbreviation": "TAMU",
+    "registrationMessage": "Registration is now open.",
+    "courseCode1": "UGST 484-502",
+    "seasonYear1": "Summer 2026",
+    "seasonYear2": "Fall 2026",
+    "term1StartDate": "May 26",
+    "term1EndDate": "August 6",
+    "term2StartDate": "August 24",
+    "term2EndDate": "December 10"
+  },
+  {
+    "item": "coding-for-data",
+    "schoolname": "Texas A&M University",
+    "trackTitle": "Coding for Data Track",
+    "credits": "3 Texas A&M credits",
+    "abbreviation": "TAMU",
+    "registrationMessage": "Registration is now open.",
+    "courseCode1": "UGST 484-502",
+    "seasonYear1": "Summer 2026",
+    "seasonYear2": "Fall 2026",
+    "term1StartDate": "May 26",
+    "term1EndDate": "August 6",
+    "term2StartDate": "August 24",
+    "term2EndDate": "December 10"
+  },
+  {
+    "item": "career-rotation",
+    "schoolname": "Texas A&M University",
+    "trackTitle": "Career Rotation Track",
+    "credits": "3 Texas A&M credits",
+    "abbreviation": "TAMU",
+    "registrationMessage": "Registration is now open.",
+    "courseCode1": "UGST 484-502",
+    "seasonYear1": "Summer 2026",
+    "seasonYear2": "Fall 2026",
+    "term1StartDate": "May 26",
+    "term1EndDate": "August 6",
+    "term2StartDate": "August 24",
+    "term2EndDate": "December 10"
+  },
+  {
+    "item": "reserve-a-seat",
+    "programName": "Texas A&M Global Career Accelerator",
+    "registrationMessage": "Registration is now open.",
+    "phone": "(979) 800-3808",
+    "abbreviation": "Texas A&M"
+  },
+  {
+    "item": "begin",
+    "credits": "3 Texas A&M credits",
+    "abbreviation": "TAMU",
+    "phone": "(979) 800-3808"
+  }
+]
